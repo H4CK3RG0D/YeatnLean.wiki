@@ -1,4 +1,4 @@
-Lean is a custom potion and core crafting material that gives players buffs and aesthetic drip.
+Lean is a custom drink item and core crafting material that gives players buffs.
 
 ## Crafting
 

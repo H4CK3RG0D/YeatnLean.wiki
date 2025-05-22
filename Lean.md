@@ -1,4 +1,3 @@
-# Lean
 Lean is a custom potion and core crafting material that gives players buffs and aesthetic drip.
 
 ## Crafting

@@ -21,5 +21,16 @@ When consumed:
 - Strength
 - Jump Boost 
 
-**Duration:** 2 minutes  
-**Cooldown:** 30 seconds before reuse  
+**Duration:** 10 seconds 
+
+---
+
+# Empty Lean Cup
+## Crafting
+
+> ⚠️ **Note**: Crafting recipe subject to change in future updates.
+
+**Lean Cup**:
+- 8x Paper
+- 1x Bucket
+

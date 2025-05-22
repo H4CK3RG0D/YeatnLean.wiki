@@ -8,7 +8,7 @@ Lean is a custom potion and core crafting material that gives players buffs and 
 **Lean Cup**:
 - 1x Redstone Block
 - 1x Redstone Dust  
-- 1x [Empty Lean Cup](#empty lean cup)  
+- 1x [Empty Lean Cup](#empty-lean-cup)
 
 **Used for**:
 - Taming Yeat  

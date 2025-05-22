@@ -1,4 +1,3 @@
-# Yeat
 Yeat is a custom mob that brings chaotic energy and trap beats into your world. Summonable, tamable, and rideable.
 
 ## Spawn Point
